@@ -4,7 +4,7 @@
 # by ../build-glassine.sh (network allowed, for the crates the fork adds).
 app-id: org.glassine.RnoteInk
 runtime: org.gnome.Platform
-runtime-version: "50"
+runtime-version: "51"
 sdk: org.gnome.Sdk
 sdk-extensions:
     - org.freedesktop.Sdk.Extension.rust-stable
